@@ -1,0 +1,64 @@
+*{
+    font-family: 'Courier New','Courier New', Courier, monospace;
+    line-height: 1.5;
+}
+body{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+    
+.Myheader{
+    background:linear-gradient(yellow,blue) ;
+    height:100px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    gap:10px;
+    margin-bottom: 20px;
+}
+.Notes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.art{
+
+    background-color: aqua;
+    padding:20px;
+    border-radius: 10px;
+    margin:10px;
+}
+.title{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.head1{
+    font-weight:bold;
+    font-size: 18px;
+}
+.date{
+    font-size: 14px;
+}
+.Notes:hover{
+    transform: translateY(-10px);
+}
+.bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heart{
+    cursor: pointer;
+    font-size: 22px;
+   
+}
+
+.heart.active{
+    color: red;
+}
